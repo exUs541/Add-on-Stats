@@ -118,6 +118,8 @@ function details(url) {
     await page.screenshot({ path: path.join(out, file), omitBackground: transparent });
   };
   await plain("brand/logo-300x300.png", 300, 300, logo(300), true);
+  // Chrome Web Store icon: 96x96 artwork with 16px transparent padding.
+  await plain("brand/logo-128x128.png", 128, 128, `<div style="padding:16px;line-height:0">${logo(96, 0).replace('viewBox="0 0 128 128"', 'viewBox="8 8 112 112"').replace('x="0" y="0" width="128" height="128"', 'x="8" y="8" width="112" height="112"')}</div>`, true);
   const tile = (w, h, icon, title, sub) => `<div style="width:${w}px;height:${h}px;background:linear-gradient(135deg,#1e3a8a,#2563eb);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
 <div style="background:#fff;border-radius:${icon / 4}px;padding:${icon / 12}px;line-height:0">${logo(icon, 4)}</div>
 <div style="font-size:${title}px;font-weight:700;margin-top:${icon / 5}px">Add-on Stats</div>

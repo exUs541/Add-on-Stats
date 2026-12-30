@@ -40,7 +40,8 @@ anywhere else.
 
 ## Releases
 
-Raising `version` in `manifest.json` on `main` publishes to Microsoft Edge Add-ons, see
+Raising `version` in `manifest.json` on `main` publishes to Microsoft Edge Add-ons and the
+Chrome Web Store, see
 [.github/RELEASING.md](.github/RELEASING.md). Store texts and images are in
 [store-assets](store-assets/listing.md).
 
