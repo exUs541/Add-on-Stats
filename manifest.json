@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Add-on Stats for Partner Center",
+  "version": "1.0.0",
+  "description": "Shows users, live version and version in review for your extensions on the Edge overview in Partner Center.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["storage"],
+  "host_permissions": ["https://microsoftedge.microsoft.com/addons/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://partner.microsoft.com/dashboard/*",
+        "https://partner.microsoft.com/*/dashboard/*"
+      ],
+      "js": ["lib/partner.js", "lib/cache.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
