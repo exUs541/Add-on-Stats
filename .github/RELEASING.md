@@ -13,7 +13,7 @@ The **Store Release** workflow then builds the package, checks it, and uploads i
 
 - **Microsoft Edge Add-ons** (only if the three `EDGE_*` secrets exist), and
 - the **Chrome Web Store** (only if the `CHROME_*` secrets including `CHROME_EXTENSION_ID`
-  exist). This extension is published on Edge only, so the Chrome job skips.
+  exist). This extension is published in both stores.
 
 A push that does not change the version builds and verifies the package but publishes
 nothing. Pushes that only touch docs, Markdown, store artwork or `.github/` do not start
