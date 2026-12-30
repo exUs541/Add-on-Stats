@@ -121,7 +121,7 @@ The extension only acts on the Microsoft Edge overview in Partner Center (https:
 
 New item: [Developer Dashboard](https://chrome.google.com/webstore/devconsole) >
 **New item** > upload `add-on-stats-1.0.0.zip`. Name and summary come from the
-package. All files are in `store-assets/` (the icon is in `icons/`).
+package. All files are in `store-assets/`.
 
 ### Store listing
 
@@ -160,7 +160,7 @@ Add-on Stats is an independent tool and is not affiliated with, endorsed by or s
 |---|---|
 | Category | Developer Tools |
 | Language | English |
-| Store icon | `icons/icon128.png` |
+| Store icon | `brand/logo-128x128.png` |
 | Screenshots (in order) | `screenshots/screenshot-1-overview.png`, `-2-versions.png`, `-3-light.png` |
 | Small promo tile | `promo-small-440x280.png` |
 | Marquee promo tile | `promo-large-1400x560.png` |
