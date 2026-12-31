@@ -5,6 +5,8 @@
 <p align="center"><b>Users, live version and version in review for all your extensions,<br>right in the Microsoft Edge overview of Partner Center.</b></p>
 
 <p align="center">
+  <a href="https://chromewebstore.google.com/detail/emockpbcehncokmhjimmbkefnkobcfce"><img alt="Chrome Web Store" src="https://img.shields.io/badge/Chrome%20Web%20Store-Install-4285F4?logo=googlechrome&logoColor=white"></a>
+  <a href="https://microsoftedge.microsoft.com/addons/detail/addon-stats-for-partner-/dcefagaenhnghdmdpjagdalgnagkdjob"><img alt="Microsoft Edge Add-ons" src="https://img.shields.io/badge/Edge%20Add--ons-Install-0078D4?logo=microsoftedge&logoColor=white"></a>
   <img alt="Manifest V3" src="https://img.shields.io/badge/Manifest-V3-34A853">
   <a href="https://github.com/exUs541/Add-on-Stats/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/exUs541/Add-on-Stats/actions/workflows/ci.yml/badge.svg"></a>
 </p>
